@@ -10,9 +10,8 @@
  +    <a href="https://plailect.github.io/Guide/9.2.0-20U(Full).torrent" target="_blank">Old 3DS or 2DS 9.2.0 - USA</a> ([mirror](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRVY4YWVsMjVqTkU))
  +    <a href="https://plailect.github.io/Guide/9.0.0-20K(Full).torrent" target="_blank">Old 3DS or 2DS 9.0.0 - KOR</a> ([mirror](https://mega.nz/#!F1lQCJSC!8iMMstq1C_CXaASLcJyMQx4DdEq_fStuABw-dU6BJHc)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDLS13dlNJVUU5R1k))
  +    <a href="https://plailect.github.io/Guide/9.0.0-20T(Full).torrent" target="_blank">Old 3DS or 2DS 9.0.0 - TWN</a> ([mirror](https://mega.nz/#!Ns9miAjJ!5Mpy935eTD9OvdaXA4jI-7uQpTZtdvVZXptG91tBZ8Y)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDSUxVSVJETFIxUW8))
-2. Актуальная версия [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/latest)
-3. Актуальная версия одной из следующих програм:
+2. Актуальная версия одной из следующих програм:
   * Если у тебя версия ниже 9.2, то [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases)
   * Если у тебя версия выше 9.2, то [sysDowngrader](https://github.com/Plailect/sysDowngrader/releases/latest)
-4. Актуальная версия [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
-5. Стартовый набор [HBL](https://smealum.github.io/ninjhax2/starter.zip)
+3. Актуальная версия [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
+4. Стартовый набор [HBL](https://smealum.github.io/ninjhax2/starter.zip)
