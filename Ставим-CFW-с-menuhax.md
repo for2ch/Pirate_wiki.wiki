@@ -14,4 +14,5 @@
 3. Актуальная версия одной из следующих програм:
   * Если у тебя версия ниже 9.2, то [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases)
   * Если у тебя версия выше 9.2, то [sysDowngrader](https://github.com/Plailect/sysDowngrader/releases/latest)
-4. 
+4. Актуальная версия [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
+5. Стартовый набор [HBL](https://smealum.github.io/ninjhax2/starter.zip)
