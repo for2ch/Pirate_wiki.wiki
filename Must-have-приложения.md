@@ -33,6 +33,10 @@
 
 ## Через что поиграть в игры для старых поколений консоли
 
+### [Retroarch](http://www.libretro.com/)
+
+### [mGBA](https://mgba.io/)
+
 ## Для пользователей Luma3DS
 
 ### [Luma updater](https://github.com/Hamcha/lumaupdate)
