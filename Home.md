@@ -9,3 +9,7 @@
 [Прошлые треды](https://github.com/for2ch/Pirate_wiki/wiki/Треды)
 
 [Спикок "must-have" приложений](https://github.com/for2ch/Pirate_wiki/wiki/Must-have-приложения)
+
+### Что же выбрать?
+
+Если ты уже ознакомился с [основной информацией](https://github.com/for2ch/Pirate_wiki/wiki/Основная-информация), то пройди по [этой ссылке]() для сравнения текущих способов пираства.
